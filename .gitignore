@@ -1,0 +1,30 @@
+# Data files
+*.jsonl
+*.csv
+*.json
+!package.json
+lck_livestats/
+
+# Model outputs
+*.pkl
+*.joblib
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Environment
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
